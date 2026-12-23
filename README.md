@@ -17,7 +17,6 @@ beard tones from the avatar.
 
 - **Wallpapers:** the avatar on a navy glow, and the pixel sunglasses on a pixel grid
 - **Screensaver:** a `dvlprlife` wordmark
-- **Icons:** Yaru-blue-dark
 
 ### Coach Prawny
 
@@ -26,7 +25,6 @@ ink, prawn orange and board green.
 
 - **Wallpapers:** prawn chess pieces on a board, and a plain paper checkerboard
 - **Screensaver:** a `COACH PRAWNY` wordmark
-- **Icons:** Yaru-prussiangreen
 
 ## Install
 
@@ -70,7 +68,6 @@ with `omarchy branding screensaver`, it is replaced the next time you switch the
 | `colors.toml` | The palette. Omarchy generates the terminal, Hyprland, Neovim and VS Code configs from it. |
 | `backgrounds/` | Wallpapers. Cycle them with `omarchy theme bg next`. |
 | `screensaver.txt` | Screensaver art, used by the hook above. Keep it about 84 columns wide or less. |
-| `icons.theme` | Icon theme name. |
 | `chromium.theme` | Browser frame color as `R,G,B`. |
 | `preview.png` | Shown in the Omarchy theme picker and this README. |
 
