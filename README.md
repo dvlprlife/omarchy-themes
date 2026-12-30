@@ -6,8 +6,8 @@ Custom themes for [Omarchy](https://omarchy.org/), the Arch Linux and Hyprland s
 |---|---|
 | **dvlprlife** · dark | **Coach Prawny** · light |
 | ![dvlprlife theme preview](dvlprlife/preview.png) | ![Coach Prawny theme preview](coach-prawny/preview.png) |
-| **dvlprlife holiday** · dark | |
-| ![dvlprlife holiday theme preview](dvlprlife-holiday/preview.png) | |
+| **dvlprlife holiday** · dark | **dvlprlife new year** · dark |
+| ![dvlprlife holiday theme preview](dvlprlife-holiday/preview.png) | ![dvlprlife new year theme preview](dvlprlife-new-year/preview.png) |
 
 ## Themes
 
@@ -28,6 +28,14 @@ accent to Santa red and the selection to pine green.
 - **Wallpapers:** the avatar with a Santa hat on top of the flat cap, the pixel sunglasses with a pixel Santa hat, and the avatar with the Santa hat in place of the cap
 - **Screensaver:** the same `dvlprlife` wordmark
 
+### dvlprlife new year
+
+A New Year version of dvlprlife. It keeps the charcoal background and changes the
+accent to champagne gold and the selection to midnight violet.
+
+- **Wallpapers:** the avatar with a party hat on top of the flat cap and fireworks behind it, and the pixel sunglasses with a pixel party hat
+- **Screensaver:** the same `dvlprlife` wordmark
+
 ### Coach Prawny
 
 A light theme from the [coachprawny.com](https://coachprawny.com) palette: paper,
@@ -46,6 +54,7 @@ git clone https://github.com/dvlprlife/omarchy-themes.git ~/omarchy-themes
 
 ln -s ~/omarchy-themes/dvlprlife ~/.config/omarchy/themes/dvlprlife
 ln -s ~/omarchy-themes/dvlprlife-holiday ~/.config/omarchy/themes/dvlprlife-holiday
+ln -s ~/omarchy-themes/dvlprlife-new-year ~/.config/omarchy/themes/dvlprlife-new-year
 ln -s ~/omarchy-themes/coach-prawny ~/.config/omarchy/themes/coach-prawny
 
 omarchy theme set dvlprlife
