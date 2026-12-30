@@ -96,6 +96,15 @@ To make new screensaver art, render high-contrast text or a logo with
 To rebuild a preview after changing colors, run `tools/make-preview.py <theme>`.
 It needs ImageMagick, `rsvg-convert` and JetBrainsMono Nerd Font.
 
+Two scripts draw the seasonal wallpapers on top of the `dvlprlife` wallpapers.
+They need ImageMagick and `rsvg-convert`.
+
+- `tools/make-holiday-wallpapers.py` draws the Santa hats and snow.
+- `tools/make-new-year-wallpapers.py` draws the party hats and fireworks.
+
+Each script replaces the wallpapers in its theme folder. To keep them, give a
+different output folder: `tools/make-holiday-wallpapers.py /tmp/test`.
+
 ## License
 
 The color files, screensaver text, hook and tools are [MIT](LICENSE). The
